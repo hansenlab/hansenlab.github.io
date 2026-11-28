@@ -17,6 +17,20 @@ permalink: "people.html"
 GitHub: [kasperdanielhansen](https://github.com/kasperdanielhansen)  
 &nbsp;&nbsp;&nbsp;[Contact](index.html) | [CV](files/hansen_cv.pdf)  
 
+<img alt="Oliver Brown" align="left" src="media/people/obrown.jpg" width="200">
+&nbsp;&nbsp;&nbsp;Oliver Brown  
+&nbsp;&nbsp;&nbsp;ScM in Biostatsistics.  
+&nbsp;&nbsp;&nbsp;[Department of Biostatistics](http://www.biostat.jhsph.edu)  
+&nbsp;&nbsp;&nbsp;Johns Hopkins University  
+<br>
+&nbsp;&nbsp;&nbsp;
+<br><br><br><br>
+
+<br><br><br>
+
+
+### Alumni
+
 <img alt="Adam Davidovich" align="left" src="media/people/adavidovich.jpg" width="200">
 &nbsp;&nbsp;&nbsp;Adam Davidovich  
 &nbsp;&nbsp;&nbsp;Postdoctoral Fellow in Biostatsistics.  
@@ -29,17 +43,12 @@ GitHub: [kasperdanielhansen](https://github.com/kasperdanielhansen)
 
 <img alt="Afrooz Razi" align="left" src="media/people/arazi.jpg" width="200">
 &nbsp;&nbsp;&nbsp;Afrooz Razi  
-&nbsp;&nbsp;&nbsp;Graduate Student in Human Genetics  
+&nbsp;&nbsp;&nbsp;Was: Graduate Student in Human Genetics, Postdoc in Biostatistics  
 &nbsp;&nbsp;&nbsp;[Department of Genetic Medine](https://www.hopkinsmedicine.org/institute-genetic-medicine/)  
 &nbsp;&nbsp;&nbsp;Johns Hopkins University  
 <br>
 &nbsp;&nbsp;&nbsp;Website: [raziafrooz](https://raziafrooz.github.io)  
 <br><br><br><br>
-
-<br><br><br>
-
-
-### Alumni
 
 <img alt="Yi Wang" align="left" src="media/people/yiwang.jpg">
 &nbsp;&nbsp;&nbsp;Yi Wang  
