@@ -21,7 +21,7 @@ Publication Repositories
 Current Preprints
 -----------------
 
-**L Boukas**, A Razi, HT Bjornsson<sup>&dagger;</sup>, **KD Hansen**<sup>&dagger;</sup>.  
+**L Boukas**, **A Razi**, HT Bjornsson<sup>&dagger;</sup>, **KD Hansen**<sup>&dagger;</sup>.  
 _Gene constraint reveals signatures of selection on regulatory architecture._  
 bioRxiv 2026, 2020.07.04.187880.  
 [DOI](https://doi.org/10.1101/2020.07.04.187880) | 
