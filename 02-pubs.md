@@ -21,6 +21,13 @@ Publication Repositories
 Current Preprints
 -----------------
 
+**L Boukas**, A Razi, HT Bjornsson<sup>&dagger;</sup>, **KD Hansen**<sup>&dagger;</sup>.  
+_Gene constraint reveals signatures of selection on regulatory architecture._  
+bioRxiv 2026, 2020.07.04.187880.  
+[DOI](https://doi.org/10.1101/2020.07.04.187880) | 
+[Tweetorial 2020](https://twitter.com/KasperDHansen/status/1279981186400616449?s=20) |
+<span data-badge-type="4" data-doi="10.1101/2020.07.04.187880" data-hide-no-mentions="true" class="altmetric-embed"> </span>  
+
 HL Crowell<sup>&dagger;</sup>, Y Dong, I Billato, P Cai, M Emons, S Gunz, B Guo, M Li, A Mahmoud, A Manukyan, H Pagès, P Panwar, S Rao, CJ Sargeant, LS Kern, M Ramos, J Sun, M Totty, VJ Carey, Y Chen, L Collado-Torres, S Ghazanfar, **KD Hansen**, K Martinowich, KR Maynard, E Patrick, D Righelli, D Risso, S Tiberi, L Waldron, R Gottardo<sup>&dagger;</sup>, MD Robinson<sup>&dagger;</sup>, SC Hicks<sup>&dagger;</sup>, LM Weber<sup>&dagger;</sup>.  
 _Orchestrating Spatial Transcriptomics Analysis with Bioconductor._  
 bioRxiv 2025, 2025.11.20.688607.  
@@ -51,12 +58,6 @@ bioRxiv 2021, 2021.03.05.433992.
 [DOI](https://doi.org/10.1101/2021.03.05.433992) |
 <span data-badge-type="4" data-doi="10.1101/2021.03.05.433992" data-hide-no-mentions="true" class="altmetric-embed"> </span>
 
-**L Boukas**, HT Bjornsson<sup>&dagger;</sup>, **KD Hansen**<sup>&dagger;</sup>.  
-_Purifying selection acts on germline methylation to modify the CpG mutation rate at promoters._  
-bioRxiv 2020, 2020.07.04.187880.  
-[DOI](https://doi.org/10.1101/2020.07.04.187880) | 
-[Tweetorial](https://twitter.com/KasperDHansen/status/1279981186400616449?s=20) |
-<span data-badge-type="4" data-doi="10.1101/2020.07.04.187880" data-hide-no-mentions="true" class="altmetric-embed"> </span>  
 
 
 Computational Biology
